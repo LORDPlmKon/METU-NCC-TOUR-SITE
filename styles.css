@@ -1,0 +1,167 @@
+
+body{
+  margin: 0;
+}
+
+#header{
+  background-image: url(https://safatr.com/wp-content/uploads/2024/11/METU.jpg);
+  background-size: cover;
+  background-position: center;
+
+  padding: 50px 10px 50px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#title{
+  font-weight: bold;
+  color: white;
+  background: rgba(227, 24, 55, 0.85);
+  border: 2px solid white;
+  padding: 15px 7.5px;
+  border-radius: 5px;
+
+  font-size: 40px;
+
+}
+
+#subtitle{
+  color: white;
+  font-weight: bold;
+  background: rgba(227, 24, 55, 0.85);
+  border: 2px solid white;
+  padding: 10px 5px;
+  border-radius: 5px;
+}
+
+#body{
+    background: linear-gradient(180deg, #ffffff 0%, #ffe3e6 100%);
+    color: #333333; 
+    padding: 80px 20px;
+    text-align: center;
+    
+}
+
+#body-title{
+  color: #222;
+  margin-bottom: 40px;  
+  font-size: 2rem;
+}
+
+.body-para{
+ color: #555;              
+    line-height: 1.6;         
+    font-size: 0.95rem;
+    max-width: 300px;         
+    margin: 0 auto;
+}
+
+#three-reasons{
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.img-reasons{
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #D12D3A;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.img-reasons:hover{
+  transform: scale(1.15) rotate(3deg); 
+  cursor: pointer;
+  box-shadow: 0 20px 40px black;
+}
+
+.subtitle{
+  color: #D12D3A;          
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+#footer{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px; /* Reduced gap slightly to keep them connected */
+  padding: 60px 20px;
+  background: #222222; /* Dark background to ground the page */
+  color: #ffffff; /* White text for contrast */
+  flex-wrap: wrap; /* Ensures it stacks on mobile */
+
+}
+
+#contact h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #D12D3A; /* METU Red Title */
+}
+
+#contact p {
+    font-size: 1.1rem;
+    line-height: 1.8; /* Adds breathing room between lines */
+    color: #cccccc; /* Light grey is softer than pure white */
+    margin: 5px 0;
+}
+
+#guide {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    
+    /* Sleek Red Gradient */
+    background: linear-gradient(135deg, #D12D3A 0%, #8a1c25 100%);
+    
+    padding: 25px; /* More padding for a premium feel */
+    border-radius: 12px;
+    color: white;
+    max-width: 450px;
+    
+    /* Adds depth so it lifts off the dark background */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255,255,255,0.1); /* Subtle border */
+}
+
+#guide h3 {
+    margin: 0 0 5px 0; /* Tighten title to text */
+    font-size: 1.4rem;
+}
+
+#guide p {
+    margin: 0;
+    font-size: 0.95rem;
+    opacity: 0.9; /* Slightly transparent text looks more premium */
+    line-height: 1.4;
+}
+
+/* --- The Fixed Image Hover --- */
+#img-danyal {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    
+    /* Smooth transition for transform */
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+#img-danyal:hover {
+    /* SCALING instead of resizing width/height prevents layout jitter */
+    transform: scale(1.15) rotate(3deg); 
+    cursor: pointer;
+    box-shadow: 0 20px 40px black;
+}
+
+
